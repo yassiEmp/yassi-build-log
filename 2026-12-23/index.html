@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dec 23, 2026 · Yassi's build log</title>
+<meta name="description" content="Everything I shipped on Dec 23, 2026: a 42-page lead-gen site, brand accounts on 7 platforms, 3 UGC videos, a review board and a Google listing plan.">
+<meta property="og:title" content="One day of building · Dec 23, 2026">
+<meta property="og:description" content="A 42-page lead-gen site for a client, brand accounts on 7 platforms, 3 UGC videos, a review board and a Google listing plan. All in one day.">
+<meta property="og:image" content="https://yassi-build-log.vercel.app/2026-12-23/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#fafafa;--ink:#111;--mute:#6b6b6b;--line:#e6e6e6;--accent:#ff4d00}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:680px;margin:0 auto;padding:56px 22px 80px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+h1{font-size:44px;line-height:1.05;letter-spacing:-.03em;margin:14px 0 18px;font-weight:750}
+h1 span{color:var(--accent)}
+.lead{font-size:18px;color:#333}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:34px 0 8px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.stat b{display:block;font-size:30px;letter-spacing:-.02em}
+.stat small{color:var(--mute);font-size:13px}
+h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:48px 0 6px}
+.tl{list-style:none;border-left:2px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 26px 22px}
+.tl li:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--ink)}
+.tl li.win:before{background:var(--accent);border-color:var(--accent)}
+.t{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.tl h3{font-size:18px;letter-spacing:-.01em;margin:2px 0 4px}
+.tl p{color:#333}
+.no{color:var(--mute);font-size:14px;margin-top:4px}
+.shots{display:flex;gap:10px;margin-top:12px;overflow-x:auto}
+.shots img{width:150px;border-radius:12px;border:1px solid var(--line);flex:none}
+.foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.foot a{color:var(--ink)}
+@media(max-width:420px){h1{font-size:36px}.shots img{width:120px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="kicker">Build log · Wednesday, Dec 23, 2026</div>
+<h1>One day.<br><span>Everything I shipped.</span></h1>
+<p class="lead">I'm Yassi, 18, self-taught. I keep a public log of everything I build. This was Wednesday: mostly client work for a local business in Paris, plus my own tools. Client names stay private.</p>
+
+<div class="stats">
+<div class="stat"><b>42</b><small>pages on a client lead-gen site</small></div>
+<div class="stat"><b>7</b><small>brand accounts set up</small></div>
+<div class="stat"><b>3</b><small>UGC videos approved</small></div>
+<div class="stat"><b>5</b><small>first posts live</small></div>
+</div>
+
+<h2>Timeline</h2>
+<ul class="tl">
+<li class="win"><div class="t">00:40</div><h3>Shipped a 42-page lead-gen site</h3><p>New version of a client's lead site went to production and got submitted to Google: a page for every service and area, plus a short quiz that sends qualified requests straight to the business.</p>
+<div class="shots"><img src="img/site-blur.jpg" alt="Client site, blurred" loading="lazy"></div><p class="no">Blurred on purpose: client work.</p></li>
+
+<li><div class="t">00:50 – 11:45</div><h3>A phone agent that comments like a person</h3><p>Upgraded agent-droid, my open-source tool that drives an Android phone. It browses X and Instagram on a topic, watches the video, reads the top comments, then writes one useful comment. Trained on 163 real replies that worked: short, one new idea, often a real question.</p></li>
+
+<li><div class="t">12:40</div><h3>A swipe-to-approve review board</h3><p>Right = ship, left = no, up = edit, plus a voice note to comment. Nothing goes out without a swipe. Wrote a posting playbook for each of 10 platforms.</p></li>
+
+<li><div class="t">13:48 – 15:19</div><h3>Brand accounts on 7 platforms</h3><p>Instagram, TikTok, X, YouTube, Pinterest, Medium and Reddit for the client's brand, most with logo and banner. Plus a public review profile that doubles as a strong backlink.</p></li>
+
+<li><div class="t">14:16 – 17:20</div><h3>Voice-over tests</h3><p>Tried several AI voices on an animated explainer. Threw out the first one. Picked a natural Parisian voice in a blind test. Lesson: keep one clean take and cut the visuals to the words, not the other way round.</p></li>
+
+<li><div class="t">15:42 – 19:20</div><h3>UGC videos: two failed attempts</h3><p>3D-controlled b-roll won an A/B test, but it looked like AI slop, so I dropped it. A virtual presenter made with another model didn't look or sound natural, so that went too. Real footage only from now on.</p></li>
+
+<li><div class="t">18:06</div><h3>Fixed the quiz</h3><p>The quiz broke with the overnight launch. Fixed it, tested it end to end on a phone, and cleaned up 5 small things that were costing conversions.</p></li>
+
+<li><div class="t">18:37 – 21:42</div><h3>First posts live</h3><p>YouTube, X, TikTok, Pinterest and Medium. Every post ends with a call to take the free test.</p></li>
+
+<li class="win"><div class="t">20:00 – 21:33</div><h3>3 UGC videos approved</h3><p>The recipe that finally worked, copied from creators whose AI UGC actually passes: a real phone photo as the base, Veo 3.1 for image and voice in one pass, short shots, grain, no upscale. A multi-angle sheet keeps the same face across shots, every word is checked against the script, and a small "virtual image" label stays on screen.</p>
+<div class="shots"><img src="img/veo-8mois.jpg" alt="UGC video 1" loading="lazy"><img src="img/veo-auto-manuelle.jpg" alt="UGC video 2" loading="lazy"><img src="img/veo-cpf.jpg" alt="UGC video 3" loading="lazy"></div></li>
+
+<li><div class="t">22:30</div><h3>A client's Google listing plan</h3><p>Got manager access to a client's Google Business Profile. Audited it against the top 3 on Maps and drafted the plan, the description, services and replies to all 194 reviews. Research only: nothing changes until the client signs off.</p></li>
+
+<li><div class="t">22:40</div><h3>Wrote the video recipe down</h3><p>The whole method is now a page in the brand guide: steps, prompt, checks, rules and costs. Every next video follows it.</p></li>
+</ul>
+
+<div class="foot">Yassi · <a href="https://x.com/yassi_yari">@yassi_yari</a> · building in public</div>
+</main>
+</body>
+</html>
